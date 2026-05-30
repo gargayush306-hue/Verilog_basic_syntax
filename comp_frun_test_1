@@ -1,0 +1,44 @@
+Command: vcs +cm+lic+wait +cm+lic+wait -full64 -sverilog -debug_access+all -kdb -lca \
+basic_questions.sv -top frun_test_1 -o simv_frun_test_1 -l comp_frun_test_1
+                         Chronologic VCS (TM)
+Version W-2024.09-SP2-8-T-20260213_Full64 -- Sat May 30 04:51:07 2026
+
+                    Copyright (c) 1991 - 2026 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+
+Warning-[LCA_FEATURES_ENABLED] Usage warning
+  LCA features enabled by '-lca' argument on the command line.  For more 
+  information regarding list of LCA features please refer to Chapter "LCA 
+  features" in the VCS Release Notes
+
+Parsing design file 'basic_questions.sv'
+
+Error-[TMENF-ILL] Top Module/Entity not found
+  Top module/entity/config "frun_test_1" is not found in the following library
+  list.
+  Liblist: work
+
+
+Error-[IRMINTM] Illegal module instantiations
+  Illegal to have recursive module instantiations.
+  No Top Modules Defined
+  There should be at least one top module that is not instantiated by any 
+  other module.
+
+1 warning
+2 errors
+CPU time: .239 seconds to compile

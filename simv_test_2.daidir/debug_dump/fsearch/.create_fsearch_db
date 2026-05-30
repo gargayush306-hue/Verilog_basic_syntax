@@ -1,0 +1,9 @@
+#!/bin/sh -h 
+PYTHONHOME=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/etc/search/pyh
+export PYTHONHOME
+PYTHONPATH=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/pylib27
+export PYTHONPATH
+LD_LIBRARY_PATH=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib:/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/pylib27
+export LD_LIBRARY_PATH
+/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/bin/vcsfind_create_index.exe  -z  "/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax/simv_test_2.daidir/debug_dump/fsearch/./idents_KRYJ5R.xml.gz" "/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax/simv_test_2.daidir/debug_dump/fsearch/./idents_tapi.xml.gz" -o "/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax/simv_test_2.daidir/debug_dump/fsearch/fsearch.db_tmp"
+\mv "/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax/simv_test_2.daidir/debug_dump/fsearch/fsearch.db_tmp" "/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax/simv_test_2.daidir/debug_dump/fsearch/fsearch.db"

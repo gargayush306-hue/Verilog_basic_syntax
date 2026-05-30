@@ -12,7 +12,7 @@ SVTB1 =  basic_questions.sv
 COVOP = -coveropt 3 +cover=bcft 
 VSIMOPT= -vopt -voptargs=+acc  
 VSIMBATCH= -c -do  " log -r /* ;run -all; exit"
-
+VCS= bsub -Ip -q priority -R "select[type==LINUX64 && mem>=2000] rusage[mem=2000]" -M 4000000 Vcs +cm+lic+wait -full64 -sverilog -debug_access+all -kdb -lca
 help:
 	@echo =================================================================================
 	@echo "! USAGE   	--  make target                             				!"
@@ -22,18 +22,24 @@ help:
 	@echo =================================================================================
 
 clean : clean_$(SIMULATOR)
-comp : sv_cmp_$(SIMULATOR)
-run : run_test_$(SIMULATOR)
+comp : compile_$(SIMULATOR)
+run : run_$(SIMULATOR)
 
 
 # ----------------------------- Start of Definitions for Synopsys's VCS Specific Tagets -------------------------------#
 
-sv_cmp_vcs:
-	bsub -Ip -q priority -R "select[type==LINUX64 && mem>=2000] rusage[mem=2000]" -M 4000000 Vcs +cm+lic+wait -full64 -l comp.log -sverilog -debug_access+all $(SVTB1)
+compile_%:
+	 $(VCS) $(SVTB1) -top $* -o simv_$* -l comp_$*
 	      
-run_test_vcs:	clean  sv_cmp_vcs
-	./simv -l vcs.log -no_save 
+run_%:	clean 
+	 $(VCS) $(SVTB1) -top $* -o simv_$* -l comp_$*
+	./simv_$* -l vcs_$*.log -no_save
 	
+frun_%:	clean 
+	 $(VCS) $(SVTB1) -top $* -o simv_$* -l comp_$*
+	./simv_$* +FSDB_DUMP +fsdb+all -l vcs_$*.log -no_save +fsdbfile+$*.fsdb -kdb simv_$*.daidir
+verdi_%:
+	Verdi -ssf $*.fsdb -kdb simv_$*.daidir
 clean_vcs:
 	rm -rf simv* csrc* *.tmp *.vpd *.vdb *.key *.log *hdrs.h
 	clear

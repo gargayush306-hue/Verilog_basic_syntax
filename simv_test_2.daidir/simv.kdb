@@ -1,0 +1,23 @@
+rc file Version 1.0
+
+[Design]
+COMPILE_PATH=/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax
+VCS_HOME=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213
+VERDI_HOME=/pkg/qct/software/novas/verdi3_2024.09-SP2-1
+SystemC=FALSE
+UUM=FALSE
+KDB=TRUE
+USE_NOVAS_HOME=FALSE
+COSIM=FALSE
+TOP=test_2 
+OPTION=-ssv -ssy 
+ELAB_OPTION=-ssv -ssy 
+ELAB=TRUE
+COMMON_ELAB=TRUE
+SIMV_WRAPPER=FALSE
+[Value]
+WREALX=ffff534e50535f58
+WREALZ=ffff534e50535f5a
+
+[CompInfo]
+FLOW_OPTS=-kdb=common_elab -ssv -ssy 

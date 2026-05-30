@@ -1,0 +1,11 @@
+/home/abuild/rpmbuild/BUILD/glibc-2.22/csu/../sysdeps/x86_64/crti.S
+/home/abuild/rpmbuild/BUILD/glibc-2.22/csu/../sysdeps/x86_64/crtn.S
+/home/abuild/rpmbuild/BUILD/glibc-2.22/csu/../sysdeps/x86_64/start.S
+/home/abuild/rpmbuild/BUILD/glibc-2.22/csu/elf-init.c
+/home/abuild/rpmbuild/BUILD/glibc-2.22/csu/init.c
+/home/abuild/rpmbuild/BUILD/glibc-2.22/io/../sysdeps/unix/sysv/linux/x86/bits/stat.h
+/home/abuild/rpmbuild/BUILD/glibc-2.22/io/../time/time.h
+/home/abuild/rpmbuild/BUILD/glibc-2.22/io/fstat64.c
+/home/abuild/rpmbuild/BUILD/glibc-2.22/io/stat.c
+/home/abuild/rpmbuild/BUILD/glibc-2.22/io/stat64.c
+/home/abuild/rpmbuild/BUILD/glibc-2.22/stdlib/atexit.c

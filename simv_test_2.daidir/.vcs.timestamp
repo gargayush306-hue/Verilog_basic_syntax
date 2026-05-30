@@ -1,0 +1,263 @@
+0
+41
++itf+/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/vcsdp_lite.tab
++vcs+lic+wait
++vcs+lic+wait
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/libvirsim.so /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/liberrorinf.so /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/libsnpsmalloc.so /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/libvfs.so
+-Mout=simv_test_2
+-Msaverestoreobj=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/vcs_save_restore_new.o
+-Msyslibs=/pkg/qct/software/novas/verdi3_2024.09-SP2-1/share/PLI/VCS/SUSE64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/include
+-Mxllcflags=
+-P
+-Xufe=2steps
+-debug_access+all
+-fsdb
+-full64
+-gen_obj
+-kdb
+-l
+-lca
+-o simv_test_2
+-picarchive
+-sverilog
+-top
+/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/bin/vcs1
+comp_test_2
+test_2
+simv_test_2
+/pkg/qct/software/novas/verdi3_2024.09-SP2-1/share/PLI/VCS/SUSE64/verdi.tab
+basic_questions.sv
+206
+__LSF_JOB_TMPDIR__=/tmp/4964682.tmpdir
+_LSB_JOB_NICE_ENV_=0
+XNLSPATH=/usr/share/X11/nls
+XKEYSYMDB=/usr/X11R6/lib/X11/XKeysymDB
+XDG_SESSION_TYPE=tty
+XDG_SESSION_ID=5
+XDG_SESSION_CLASS=user
+XDG_RUNTIME_DIR=/run/user/2329057
+XDG_DATA_DIRS=/usr/local/share:/usr/share:/usr/share/gnome
+XDG_CURRENT_DESKTOP=MATE
+XDG_CONFIG_DIRS=/etc/xdg
+XAUTHLOCALHOSTNAME=vl-ayugar-roc
+WINDOWMANAGER=/usr/bin/gnome
+VTE_VERSION=6602
+VMT_VERSION=
+VMR_MODE_FLAG=64
+VIRSIMHOME=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/gui/virsim
+VG_GNU_PACKAGE=/pkg/synopsys/vcs/vg_gnu_package/2024.09/linux
+VERDI_HOME=/pkg/qct/software/novas/verdi3_2024.09-SP2-1
+VERA_INSTALL_ROOT=/pkg/synopsys/vera
+VENDOR=unknown
+VCS_VERSION=vcs-mx_vW-2024.09-SP2-8-T-20260213
+VCS_PYTHON3=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/bin/Python3/bin/python3
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_LOG_FILE=comp_test_2
+VCS_LCAMSG_PRINT_OFF=1
+VCS_INTERNAL_CONVERTEDLIBS=
+VCS_INSTALL_ROOT=/pkg/synopsys/vcs
+VCS_HOME=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213
+VCS_EXEC_DONE=1
+VCS_EM64T_PURE64=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=suse64
+USER_PATH=/pkg/wts/qct/bin:/usr2/ayugar/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/lib/mit/bin:/usr/lib/mit/sbin:/pkg/icetools/bin:/pkg/hwtools/bin:/pkg/netscape/bin:/pkg/gnu/bin:/pkg/qcaetools/syseng/bin:/prj/vlsi/tools/bin:/usr/atria/bin:/opt/rational/clearquest/bin:/opt/rational/common/bin:/local/mnt/workspace/eclipse/eclipse:/local/mnt/workspace/jre/jre1.5.0_17/bin:/pkg/qct/tardis/clearcase/scripts:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/usr2/ayugar/.local/bin:/pkg/qct/software/gnu64/VSCode/1.85/bin:/prj/qct/chips/lehua/roc/scratch_verif_ayugar/PYTHON_VENV/python3_sles15_venv/bin:/bin:/usr/bin:/bin:/usr/bin:/sbin:/usr/sbin:/usr/local/bin:/usr/local/sbin
+UNAME=/bin/uname
+TOOL_HOME=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64
+TECHDIR=/prj/vlsi/tools/tech
+TECH=/prj/vlsi/tools/tech
+SYNOPSYS_SIM=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213
+SVR_TESTS=/prj/qct/chips/soc/sandiego/dv/dev_qsam/tests
+SVR_MODELS=/prj/qct/chips/soc/sandiego/dv/dev_qsam/models
+SUBSCRIPTIONS=qct_clearcase
+SSH_CONNECTION=10.118.17.101 54112 10.118.31.201 22
+SSH_CLIENT=10.118.17.101 54112 22
+SSH_AUTH_SOCK=/run/user/2329057/keyring/ssh
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPS_VCS_VHDL_WRAPPER_KDB=1
+SNPS_VCS_PYTHON3=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/bin/Python3/bin/python3
+SNPS_VCS_CLANG_PATH=/pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=suse32
+SNPS_ANOMALY_DISABLE=1
+SITE_LOC=roc
+SITE=roc
+SINGULARITY_NAME=hweng_sles12_latest.sif
+SINGULARITY_ENVIRONMENT=/.singularity.d/env/91-environment.sh
+SINGULARITY_CONTAINER=/pkg/qct/software/engcompute/singularity-images/hweng_sles12_latest.sif
+SINGULARITY_COMMAND=exec
+SINGULARITY_BIND=/etc/lsf.conf,/afs,/run/systemd/journal,/etc/services,/var/opt/quest/vas/vasd,/etc/nsswitch.conf,/tmp/container_mail_spool_4964682_0_sLrNkfPBMY:/var/adm/gv/cache,/tmp/container_mail_spool_4964682_0_sLrNkfPBMY/ssmtp.conf:/etc/ssmtp/ssmtp.conf:ro
+SHELL_TYPE=C
+SESSION_MANAGER=local/vl-ayugar-roc:@/tmp/.ICE-unix/6964,unix/vl-ayugar-roc:/tmp/.ICE-unix/6964
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+SBD_KRB5CCNAME_VAL=
+QT_SYSTEM_DIR=/usr/share/desktop-data
+QT_SCALE_FACTOR=1
+QT_QPA_PLATFORMTHEME=gtk2
+QT_FONT_DPI=100
+QGENIE_API_KEY=b0926704-fff9-4ace-abf9-a215a2b33ee6
+QEMU_AUDIO_DRV=pa
+QC_USER_UMASK=2
+QC_SECONDARY_OS=sles15
+QC_LSF_SUB_USER=ayugar
+QC_LSF_COMMANDLINE=Vcs +cm+lic+wait -full64 -sverilog -debug_access+all -kdb -lca basic_questions.sv -top test_2 -o simv_test_2 -l comp_test_2
+QC_JOB_RLIMIT_RUN=432000
+QC_DEFAULT_OS=sles12
+QC_DCAP_RUN=Y
+QC_DCAP_LSB_PROJECT_NAME=24397.05.dv.intgr.misc
+QC_D3AI_TOKEN=/pkg/qct/software/platform/lsf/common/d3ai/d3_api_token
+PYTHONSTARTUP=/etc/pythonstart
+PROMPT_COMMAND=PS1="Singularity> "; unset PROMPT_COMMAND
+OVA_UUM=0
+OSTYPE=linux
+NOVAS_VERSION=2010.07
+NOVAS_LD_PATH=/pkg/novas/2010.07/share/PLI/snps_unified/LINUX
+NOVAS_HOME=/pkg/novas/2010.07
+NOVAS_FSDB_ENABLE=0
+NNTPSERVER=news.qualcomm.com
+MPOVER_TOOLS_HOME=/prj/qct/chips/soc/roc/dv/mpover/mpover-tools-home/golden_releases/latest
+MOZILLA_HOME=/pkg/netscape/bin
+MORE=-sl
+MINICOM=-c on
+MHDL_TRUE_DELTA_SYNCH=1
+MFLAGS=
+MATLABPATH=/pkg/qcaetools/syseng
+MATE_DESKTOP_SESSION_ID=this-is-deprecated
+MAKE_TERMOUT=/dev/pts/23
+MAKE_TERMERR=/dev/pts/23
+MAKELEVEL=1
+MAGIC_PATH=/pkg/qct/tardis/clearcase/scripts/magic_files/qct-las
+LS_SUBCWD=/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax
+LS_OPTIONS=-N --color=tty -T 0
+LS_JOBPID=47553
+LS_EXEC_T=START
+LS_EXECCWD=/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax
+LSF_VERSION=36
+LSF_SERVERDIR=/pkg/qct/software/platform/lsf/10.1/ROC/10.1/etc
+LSF_PREDICT_RUN=0 1800.0 0.0
+LSF_PREDICT_MEM_APPLIED=Y
+LSF_PREDICT_MEMLIMIT=4000000 - 0.0
+LSF_PREDICT_MEM=2000 1024.0 1024.0
+LSF_PREDICT_CPU=0 1.0 0.0
+LSF_LOGDIR=/var/log/lsf
+LSF_LIM_API_NTRIES=1
+LSF_LIBDIR=/pkg/qct/software/platform/lsf/10.1/ROC/10.1/lib
+LSF_LD_LIBRARY_PATH=/pkg/qct/software/platform/lsf/10.1/ROC/10.1/lib
+LSF_JOB_TOKEN=f8bd7c46fdcb91486953e5b853f69180b201e627
+LSF_JOB_TIMESTAMP_VALUE=1780143626
+LSF_INVOKE_CMD=bsub
+LSF_GRIDQ=Y
+LSF_ENVDIR=/pkg/qct/software/platform/lsf/10.1/ROC/conf
+LSF_CGROUP_TOPDIR_KEY=ROC
+LSF_BINDIR=/pkg/qct/software/platform/lsf/10.1/ROC/10.1/bin
+LSFUSER=ayugar
+LSB_XFER_OP=
+LSB_USEPTY=y
+LSB_UNIXGROUP_INT=users
+LSB_TRAPSIGS=trap # 15 10 12 2 1
+LSB_SUB_USER=ayugar
+LSB_SUB_RES_REQ=select[type==LINUX64 && maxmem>=2048&&(sles12||sles15)] rusage[mem=1024]
+LSB_SUB_HOST=vl-ayugar-roc
+LSB_RES_GET_FANOUT_INFO=Y
+LSB_RESIZABLE=Y
+LSB_QUEUE=priority
+LSB_PROJECT_NAME=24397.05.dv.intgr.misc
+LSB_OUTDIR=/prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax
+LSB_MCPU_HOSTS=las-colo41-b8-32 1 
+LSB_MAX_NUM_PROCESSORS=1
+LSB_JOB_STARTER=jobstarter "%USRCMD"
+LSB_JOB_NICE=0
+LSB_JOB_EXECUSER=ayugar
+LSB_JOB_CGROUP_PARENT=/lsf/ROC/job.4964682.47553.1780143626
+LSB_JOBRES_PID=47553
+LSB_JOBRES_CALLBACK=47973@las-colo41-b8-32
+LSB_JOBNAME=Vcs +cm+lic+wait -full64 -sverilog -debug_access+all -kdb -lca basic_questions.sv -top test_2 -o simv_test_2 -l comp_test_2
+LSB_JOBINDEX=0
+LSB_JOBID=4964682
+LSB_JOBFILENAME=/prj/icecad/lsfrocspool/x/ayugar/1780143622.4964682
+LSB_JOBEXIT_STAT=0
+LSB_INTERACTIVE=Y
+LSB_HOSTS=las-colo41-b8-32
+LSB_EXIT_PRE_ABORT=99
+LSB_EXEC_CLUSTER=ROC
+LSB_EFFECTIVE_RSRCREQ=select[((type == LINUX64 &&maxmem>=2048&&(sles12||sles15)) && (type == any)) && ((health == ok ) && (type == any))] order[-maxmem:-mem:-slots:r15s:pg] rusage[mem=1024.00] span[hosts=1] 
+LSB_EEXEC_REAL_UID=
+LSB_EEXEC_REAL_GID=
+LSB_ECHKPNT_RSH_CMD=/usr/bin/ssh -o 'ConnectionAttempts 1' -o 'ConnectTimeout 1' -o 'Protocol 2' -o 'FallBackToRsh no' -o 'StrictHostKeyChecking no' -o 'ForwardX11 no'
+LSB_DOCKER_JOB_STARTTS=1780143626
+LSB_DJOB_RANKFILE=/prj/icecad/lsfrocspool/x/ayugar/1780143622.4964682.hostfile
+LSB_DJOB_NUMPROC=1
+LSB_DJOB_HOSTFILE=/prj/icecad/lsfrocspool/x/ayugar/1780143622.4964682.hostfile
+LSB_CHKFILENAME=/prj/icecad/lsfrocspool/x/ayugar/1780143622.4964682
+LSB_CGROUP_SBD_SIG_PGIDS=y
+LSB_BATCH_JID=4964682
+LSB_AFFINITY_HOSTFILE=/prj/icecad/lsfrocspool/x/ayugar/1780143622.4964682.hostAffinityFile
+LSB_ACCT_FILE=/tmp/4964682.tmpdir/.1780143622.4964682.acct
+LM_PROJECT=2439705dvi18526053049646820000
+LIBGL_DEBUG=quiet
+LIB=/prj/vlsi/tools/libraries
+LESS_ADVANCED_PREPROCESSOR=no
+LESSOPEN=lessopen.sh %s
+LESSKEY=/etc/lesskey.bin
+LESSCLOSE=lessclose.sh %s %s
+LESS=-M -I -R
+LC_ALL=en_US.UTF-8
+KRB5CCNAME=
+JRE_HOME=/usr/lib64/jvm/java-1.8.0-openjdk-1.8.0/jre
+JOB_TERMINATE_INTERVAL=10
+ICAROOT=/pkg/wts/qct/bin
+HOSTTYPE=x86_64-linux
+G_FILENAME_ENCODING=@locale,UTF-8,ISO-8859-15,CP1252
+G_BROKEN_FILENAMES=1
+GV2_ENV=sourced
+GTK_OVERLAY_SCROLLING=0
+GROUP=users
+GPG_TTY=/dev/pts/23
+FROM_HEADER=
+ESUB_PREDICT_TMPFILE=/tmp/K7M57P5Jeh
+DW_LICENSE_OVERRIDE=DesignWare-Regression
+DRM_PROJECT=24397.05.dv.intgr.misc
+DISTRO=sles15sp4
+DESIGNWARE_HOME=/pkg/qct/verif/synopsys/dw_home
+DCONF_PROFILE=qc_mate
+DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-urNz1GGyUb,guid=caa9c0084e5fa51b8d1ec3b369d356fa
+CVS_RSH=ssh
+CSHRCREAD=true
+CSHEDIT=emacs
+CPU=x86_64
+COLORTERM=truecolor
+CLEARCASE_MKELEM_USE_GRPLIST=true
+CLEARCASE_BLD_UMASK=2
+CCASE_DISABLE_FDN_REUSE=TRUE
+BSUB_BLOCK_EXEC_HOST=
+AUDIODRIVER=pulseaudio
+0
+0
+3
+1780142877 basic_questions.sv
+1743412092 /pkg/qct/software/novas/verdi3_2024.09-SP2-1/share/PLI/VCS/SUSE64/verdi.tab
+1772182733 /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/vcsdp_lite.tab
+4
+1772182709 /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/libvirsim.so
+1772182708 /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/liberrorinf.so
+1772182731 /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/libsnpsmalloc.so
+1772182714 /pkg/qct/software/synopsys/vcs/vcs-mx_vW-2024.09-SP2-8-T-20260213/suse64/lib/libvfs.so
+1780143636 simv_test_2.daidir
+-1 partitionlib
