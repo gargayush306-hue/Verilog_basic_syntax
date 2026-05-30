@@ -1,0 +1,9 @@
+Command: /prj/qct/chips/lehua/roc/scratch_verif_ayugar/GITHUB_LOCAL/Verilog_basic_syntax/./simv -l vcs.log -no_save
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version W-2024.09-SP2-8-T-20260213_Full64; Runtime version W-2024.09-SP2-8-T-20260213_Full64;  May 30 01:44 2026
+xxx1
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 0
+CPU Time:      0.240 seconds;       Data structure size:   0.0Mb
+Sat May 30 01:44:11 2026
